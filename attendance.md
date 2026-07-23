@@ -1,7 +1,8 @@
 ## Present
 - Kamrul
--Mehedi
+- Mehedi
 
 ## Absent
--Nur
--Khokon
+- Nur
+- Khokon
+- Shefali
